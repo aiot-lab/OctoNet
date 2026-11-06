@@ -4,10 +4,10 @@
 
 ### *The Ultimate Multi-Modal Human Activity Understanding Toolkit*
 
-[![Project Page](https://img.shields.io/badge/🌐%20Project%20Page-Visit%20Now-blue?style=for-the-badge&logo=web)](https://aiot-lab.github.io/OctoNet/)
-[![GitHub](https://img.shields.io/badge/💻%20GitHub-View%20Source-lightgrey?style=for-the-badge&logo=github)](https://github.com/aiot-lab/OctoNet)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow?style=for-the-badge)](https://huggingface.co/datasets/hku-aiot/OctoNet)
-[![License](https://img.shields.io/badge/📄%20License-GPLv3-blue?style=for-the-badge&logo=opensourceinitiative)](https://img.shields.io/badge/License-GPLv3-blue.svg)
+[![Project Page](https://img.shields.io/badge/🌐%20Project%20Page-Visit%20Now-blue?style=flat&logo=web)](https://aiot-lab.github.io/OctoNet/)
+[![GitHub](https://img.shields.io/badge/💻%20GitHub-View%20Source-lightgrey?style=flat&logo=github)](https://github.com/aiot-lab/OctoNet)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow?style=flat)](https://huggingface.co/datasets/hku-aiot/OctoNet)
+[![License](https://img.shields.io/badge/📄%20License-GPLv3-blue?style=flat&logo=opensourceinitiative)](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
 ---
 
