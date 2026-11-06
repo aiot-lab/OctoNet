@@ -6,6 +6,7 @@
 
 [![Project Page](https://img.shields.io/badge/🌐%20Project%20Page-Visit%20Now-blue?style=for-the-badge&logo=web)](https://aiot-lab.github.io/OctoNet/)
 [![GitHub](https://img.shields.io/badge/💻%20GitHub-View%20Source-lightgrey?style=for-the-badge&logo=github)](https://github.com/aiot-lab/OctoNet)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow?style=for-the-badge)](https://huggingface.co/datasets/hku-aiot/OctoNet)
 [![License](https://img.shields.io/badge/📄%20License-GPLv3-blue?style=for-the-badge&logo=opensourceinitiative)](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
 ---
@@ -758,24 +759,13 @@ python main.py --config_file ira_rf_net_pose --cuda_index 0 --mode 2 --pretraine
 
 ### 📜 **License**
 
-<div align="center">
-
-**⚖️ Open Source License:**
-
-</div>
-
 This project is licensed under the **GPL-3.0 License**. See the [LICENSE](./LICENSE) file for complete details.
 
 ### 📚 **Citation**
 
-<div align="center">
-
-**🔬 Academic Recognition:**
-
-</div>
-
 If you find this work useful in your research, please cite our paper:
 
+```bibtex
 @article{yuan2026octonet,
   title={OctoNet: A large-scale multi-modal dataset for human activity understanding grounded in motion-captured 3D pose labels},
   author={Yuan, Dongsheng and Zhang, Xie and Hou, Weiying and Lyu, Sheng and Yu, Yuemin and Yu, Luca Jiang-Tao and Li, Chengxiao and Wu, Chenshu},
@@ -783,7 +773,7 @@ If you find this work useful in your research, please cite our paper:
   volume={38},
   year={2026}
 }
-
+```
 <div align="center">
 
 ---
