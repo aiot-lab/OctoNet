@@ -7,6 +7,9 @@
 [![Project Page](https://img.shields.io/badge/🌐%20Project%20Page-Visit%20Now-blue?style=flat&logo=web)](https://aiot-lab.github.io/OctoNet/)
 [![GitHub](https://img.shields.io/badge/💻%20GitHub-View%20Source-lightgrey?style=flat&logo=github)](https://github.com/aiot-lab/OctoNet)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow?style=flat)](https://huggingface.co/datasets/hku-aiot/OctoNet)
+<br>
+[![NeurIPS 2025](https://img.shields.io/badge/🎓%20NeurIPS%202025-Accepted-success?style=flat)](https://openreview.net/forum?id=z3TftXOizf)
+[![UbiComp Tutorial](https://img.shields.io/badge/📚%20UbiComp-Tutorial-purple?style=flat)](https://aiot-lab.github.io/MuMoSe/)
 [![License](https://img.shields.io/badge/📄%20License-GPLv3-blue?style=flat&logo=opensourceinitiative)](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
 ---
@@ -766,12 +769,12 @@ This project is licensed under the **GPL-3.0 License**. See the [LICENSE](./LICE
 If you find this work useful in your research, please cite our paper:
 
 ```bibtex
-@article{yuan2026octonet,
+@article{yuan2025octonet,
   title={OctoNet: A large-scale multi-modal dataset for human activity understanding grounded in motion-captured 3D pose labels},
   author={Yuan, Dongsheng and Zhang, Xie and Hou, Weiying and Lyu, Sheng and Yu, Yuemin and Yu, Luca Jiang-Tao and Li, Chengxiao and Wu, Chenshu},
   journal={Advances in Neural Information Processing Systems},
   volume={38},
-  year={2026}
+  year={2025}
 }
 ```
 <div align="center">
